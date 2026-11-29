@@ -7,7 +7,7 @@ Built with React 19, plain CSS and esbuild. Static output, no backend.
 
 **[Live site](https://simaantraj.github.io/REPO-NAME/)** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/simant-raj/) &nbsp;|&nbsp; [GitHub](https://github.com/simaantraj)
 
-![Desktop preview](screenshots/desktop.png)
+![Desktop preview](https://raw.githubusercontent.com/simaantraj/REPO-NAME/main/screenshots/desktop.png)
 
 </div>
 
@@ -26,7 +26,7 @@ Built with React 19, plain CSS and esbuild. Static output, no backend.
 
 | Projects | Mobile |
 | --- | --- |
-| ![Projects section](screenshots/work.png) | <img src="screenshots/mobile.png" alt="Mobile preview" width="260"> |
+| ![Projects section](https://raw.githubusercontent.com/simaantraj/REPO-NAME/main/screenshots/work.png) | <img src="https://raw.githubusercontent.com/simaantraj/REPO-NAME/main/screenshots/mobile.png" alt="Mobile preview" width="260"> |
 
 ## Tech stack
 
@@ -77,6 +77,7 @@ Then open `http://localhost:5173`.
 │   ├── components/          # Header, Hero, Work, Tools, Craft, Journey, Life, Contact, Footer
 │   ├── motion/swarm.js      # Builder Swarm engine
 │   └── styles.css
+├── screenshots/             # images used in this README
 └── docs/                    # built site served by GitHub Pages
 ```
 
